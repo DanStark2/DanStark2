@@ -1,7 +1,7 @@
 # Dan Stark
 
-Indie game developer focused on gameplay-first design using Godot.  
-I make experimental games that are fun, weird, and a little broken
+Indie game developer focused on making small games using Godot.  
+I make any games that I feel like making.
 
 **Currently working on:** "a few game projects" 
 **Main tools:** Godot · GDScript · Python
